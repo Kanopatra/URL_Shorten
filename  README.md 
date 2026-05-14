@@ -1,0 +1,38 @@
+# Short URL Backend API
+
+A simple URL shortener backend project built using Node.js, Express.js, MongoDB, and Mongoose.
+
+## 🚀 Features
+
+- Create short URLs
+- Redirect short URL to original URL
+- MongoDB database integration
+- REST API architecture
+- Middleware support
+- Mongoose models and controllers
+- Visit history tracking
+
+---
+
+## 🛠️ Tech Stack
+
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- shortid
+- Nodemon
+
+---
+
+## 📁 Project Structure
+
+```bash
+Short_URL/
+│
+├── controllers/
+├── models/
+├── routes/
+├── connection.js
+├── index.js
+├── package.json
